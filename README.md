@@ -1,7 +1,7 @@
 # Alexandre Régnier
 
-Étudiant en première année de BUT Informatique.
-J’aime comprendre comment les choses fonctionnent. Je construis, je casse, je répare et j’écris tout ce que j’apprends en chemin !
+Étudiant en première année de BUT Informatique, après une licence de japonais.
+Je monte un cluster Kubernetes chez moi, je le casse souvent, et je note tout ce que j'apprends en le réparant.
 
 [LinkedIn](https://www.linkedin.com/in/alexandre-regnier2/)
 
@@ -9,39 +9,39 @@ J’aime comprendre comment les choses fonctionnent. Je construis, je casse, je 
 
 ## Ce qui m'intéresse
 
-- **Sécurité** : approche shift-left, sécurité runtime, supply chain
-- **Infrastructure** : Linux, réseau, automatisation (Ansible, Terraform)
-- **Cloud-native** : Kubernetes, GitOps, observabilité
+- La sécurité : shift-left, sécurité runtime, supply chain
+- L'infra : Linux, réseau, automatisation avec Ansible et Terraform
+- Le cloud-native : Kubernetes, GitOps, observabilité
 
-Je suis arrivé ici par un chemin atypique : une licence de japonais (LLCER, JLPT N2), puis une réorientation vers l'informatique. Apprendre une langue et apprendre l'infra, c'est le même exercice : accepter de ne rien comprendre au début, puis avancer par petites victoires.
+Avant l'informatique, j'ai fait une licence LLCER japonais (JLPT N2). Au fond, c'est le même exercice : au début on ne comprend rien, et on avance par petites victoires.
 
 ---
 
-## Mon terrain d'entraînement : Himmel
+## Himmel, mon homelab
 
-Un cluster **Kubernetes bare-metal** (3 Lenovo M720q) que je traite comme un environnement de production : tout est déployé en code, surveillé et scanné.
+Un cluster Kubernetes bare-metal sur 3 Lenovo M720q. Tout passe par Git : Terraform et Ansible pour les machines, ArgoCD pour le reste. Je le fais évoluer vers des pratiques de production, avec des scans en CI et des audits de sécurité réguliers dont je corrige les points un par un.
 
-**Stack :** Terraform · Ansible · ArgoCD · Cilium (eBPF) · Prometheus / Grafana / Loki · Falco · Kyverno · Trivy · Gitleaks · Semgrep
+Stack : Terraform, Ansible, ArgoCD, Cilium, Prometheus, Grafana, Loki, Falco, Kyverno, Trivy, Gitleaks, Semgrep.
 
-**Un choix que j'assume :** j'ai choisi Cilium parce qu'il réunit réseau, Network Policies, observabilité (Hubble) et beaucoup d'autres fonctionnalités (L2 announcements, Gateway API…). C'est aussi une technologie qui monte, et j'avais envie de me former sur celle-ci.
+J'ai pris Cilium pour avoir le réseau, les Network Policies et l'observabilité (Hubble) dans un seul outil plutôt que trois. Hubble m'a d'ailleurs servi à comprendre pourquoi mes premières policies ne filtraient pas ce que je croyais : derrière la Gateway, nginx ne voit jamais l'IP du client, seulement l'Envoy de la Gateway.
 
-Les décisions, les erreurs et les corrections sont dans **20+ devlogs** : [lire les devlogs](https://github.com/Alexandre1609-bit/Projet-Himmel/tree/main/docs).
+Une vingtaine de devlogs racontent les choix, les erreurs et les corrections : [les devlogs](https://github.com/Alexandre1609-bit/Projet-Himmel/tree/main/docs).
+Un exemple de démarche complète, du test raté à la policy validée : [CiliumNetworkPolicy pour nginx](https://github.com/Alexandre1609-bit/Projet-Himmel/issues/21).
 
-**En ce moment :** j'approfondis ce qui est déjà déployé. La suite (Network Policies, SBOM, Cosign, Workload Identity) viendra quand je serai plus à l'aise avec l'existant.
+En ce moment, je corrige les failles relevées par mon premier audit réalisé avec l'IA : Network Policies, Pod Security, durcissement des nœuds et de la CI.
 
 ---
 
 ## Certifications
 
-**Obtenues :**
-- **CCNA 200-301** (2026)
+- CCNA 200-301 (2026)
 - LPI Linux Essentials (2025)
-- TryHackMe Pre-Security & Cyber Security 101 (2025)
+- TryHackMe Pre-Security et Cyber Security 101 (2025)
 
-**Visées :** CKA et Terraform Associate, puis une certification cloud (Aws et / ou Gcp).
+Prochaines : CKA et Terraform Associate, puis une certif cloud (AWS ou GCP).
 
 ---
 
-## En dehors de tout ça
+## À côté
 
-Piano, lecture, Japon, et probablement trop de café.
+Piano, lecture, et le Japon.
