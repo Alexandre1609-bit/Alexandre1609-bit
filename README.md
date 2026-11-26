@@ -44,4 +44,4 @@ Prochaines : CKA et Terraform Associate, puis une certif cloud (AWS ou GCP).
 
 ## À côté
 
-Piano, lecture, et le Japon.
+Piano, lecture, course à pieds et le Japon.
